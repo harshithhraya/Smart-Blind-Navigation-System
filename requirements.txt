@@ -1,0 +1,16 @@
+# Core inference / vision
+ultralytics>=8.1.0
+opencv-python-headless>=4.9.0
+numpy>=1.26.0
+
+# Raspberry Pi camera interface
+# (installed via apt as python3-picamera2 on Raspberry Pi OS; listed here
+#  for reference - do NOT pip install this on the Pi, use apt instead)
+# picamera2
+
+# GPIO / ultrasonic sensor
+gpiozero>=2.0
+RPi.GPIO>=0.7.1
+
+# Voice output
+# espeak-ng is a system package, installed via apt (see README), not pip.
